@@ -1,4 +1,4 @@
-# Installation
+# Installing Backend
 
 Checkout the code from our git repository
 
@@ -56,4 +56,31 @@ Start the application
 
 ```shell
 python3 manage.py runserver
+```
+
+
+
+## Building Frontend
+
+For building frontend code, you will need the following node version.
+
+```shell
+node -v
+  v12.22.12
+  
+npm -v      
+  6.14.16  
+```
+
+Once you have the above node version installed, install node dependencies using the following command.
+
+```shell
+npm install
+```
+
+Now, you can build 
+
+```shell
+npm run start
+npm run build # to generate production build
 ```
