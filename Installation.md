@@ -60,7 +60,7 @@ python3 manage.py runserver
 
 
 
-## Building Frontend
+# Building Frontend
 
 For building frontend code, you will need the following node version.
 
